@@ -8,7 +8,7 @@ Version:	50.0
 Release:	3
 License:	GPLv2+
 Group:		Editors 
-Url:		https://gedit.pn.org/
+Url:		https://gedit-text-editor.org/
 #Source0:	https://ftp.gnome.org/pub/GNOME/sources/gedit-plugins/47/%{name}-%{version}.tar.xz
 Source0:  https://gitlab.gnome.org/World/gedit/gedit-plugins/-/archive/%{version}/gedit-plugins-%{version}.tar.bz2
 
